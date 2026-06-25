@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ParcInfoApplication<parc-informatique>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.parcinfo.ParcInfoApplication",
+            "projectName": "parc-informatique",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

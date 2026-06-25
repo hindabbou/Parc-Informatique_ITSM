@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "parc-informatique-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "C:\\Users\\adame\\Desktop\\ParcInfo_Project\\parc-informatique-frontend"],
+      "port": 5173,
+      "autoPort": true
+    }
+  ]
+}

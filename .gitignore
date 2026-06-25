@@ -1,0 +1,30 @@
+# ─── Backend Java / Spring Boot ───────────────────────────────────────────────
+parc_informatique_backend/target/
+parc_informatique_backend/*.log
+parc_informatique_backend/**/*.log
+*.class
+
+# ─── Frontend ────────────────────────────────────────────────────────────────
+parc-informatique-frontend/node_modules/
+parc-informatique-frontend/dist/
+parc-informatique-frontend/.env
+
+# ─── Module IA Python ────────────────────────────────────────────────────────
+ia_module/.env
+ia_module/.env.save
+ia_module/venv/
+ia_module/__pycache__/
+ia_module/**/__pycache__/
+ia_module/**/*.pyc
+ia_module/models/*.pkl
+
+# ─── Secrets ──────────────────────────────────────────────────────────────────
+*.env
+.env.*
+!.env.example
+*.env.save
+secrets/
+
+# ─── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
